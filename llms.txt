@@ -1,0 +1,16 @@
+# The cost of a separable phase reference in a Bell test
+
+> For a single-particle Bell test with one reference mode per site and total reference cap N, separability multiplies the optimal leading CHSH deficit by eight even with sector-dependent measurements.
+
+The score deficit is measured from 2√2. With only a mean total number bound, the penalty factor falls to about 1.535. The reference has a single mode on each side, so extra degeneracies cannot carry a separate Bell pair.
+
+## Reading routes
+- [Question and scope](https://github.com/GoGoKo699/Single-Particle-CHSH-Cost/blob/main/README.md)
+- [Definitions, assumptions and statement](https://github.com/GoGoKo699/Single-Particle-CHSH-Cost/blob/main/science/README.md)
+- [A centered bound on number gradients](https://github.com/GoGoKo699/Single-Particle-CHSH-Cost/blob/main/science/number-cost.md)
+- [Worked example](https://github.com/GoGoKo699/Single-Particle-CHSH-Cost/blob/main/learning/tutorial.md)
+- [Thirty milestones and textbook sections](https://github.com/GoGoKo699/Single-Particle-CHSH-Cost/blob/main/learning/README.md)
+- [Comparisons and attribution](https://github.com/GoGoKo699/Single-Particle-CHSH-Cost/blob/main/references/README.md)
+- [Tests, expected output and limitations](https://github.com/GoGoKo699/Single-Particle-CHSH-Cost/blob/main/verification/README.md)
+
+Use the proof for quantitative claims. Keep the model restrictions with the conclusion.
